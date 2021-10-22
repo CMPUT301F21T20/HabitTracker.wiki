@@ -9,6 +9,7 @@ What Was Discussed:
 - Create Github Milestone for Half-way Checkpoint and assign issues to complete by halfway checkpoint to that milestone
 - Everyone to choose tasks to complete by next week
 - Before Closing a pull request link the pull request to the issue
+- Make sure to have someone review your pull requests and merge them!
 
 Role assignment:
 1.1 Add Habit - Yash
