@@ -24,8 +24,8 @@ What Was Discussed:
 - Have Habit Tracking be tracked like snapchat streaks
 
 Role assignment:
-1.1 Add Habit - Yash
-Authentication / Firebase - Vardan
-Create User Class / Firebase - Tim
-Habit Event / Update UML - Mark
-UI Update - Charlotte / Jiannin
+- 1.1 Add Habit - Yash
+- Authentication / Firebase - Vardan
+- Create User Class / Firebase - Tim
+- Habit Event / Update UML - Mark
+- UI Update - Charlotte / Jiannin
