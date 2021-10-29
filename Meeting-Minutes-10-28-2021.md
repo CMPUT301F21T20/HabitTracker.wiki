@@ -2,6 +2,7 @@ Agenda:
 - What should we do for testing
 - Go over auth
 - Go over UI
+- Look into user management
 
 Atendees:
 - zhuo7
