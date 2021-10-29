@@ -13,5 +13,6 @@ Atendees:
 - simiao4
 
 Action Items (To be assigned from TA):
-make subtasks for every issue
+make subtasks for every issue depending on the issue and developers work/need.
 update UML (showing polymorphism)
+Make Home page descriptive.
