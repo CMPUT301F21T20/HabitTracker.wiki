@@ -13,3 +13,5 @@ Atendees:
 - simiao4
 
 Action Items (To be assigned from TA):
+make subtasks for every issue
+update UML (showing polymorphism)
