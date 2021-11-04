@@ -16,3 +16,9 @@ Atendees:
 - simiao4
 
 Action Items (To be assigned from TA):
+- Yes, if possible else create an issue regarding javadoc and paste errors in the comments of the issue. But javadoc comments should be present in the code.
+- I can not see in the issue what you have done. so I can not comment on that.
+- You tell me. Are all user requirements fulfilled and respective classes have been created?
+- Yes you need to use firebase.
+- No it's not compusory.
+- You should add a readme and javadocs comments and if possible generated javadoc.
