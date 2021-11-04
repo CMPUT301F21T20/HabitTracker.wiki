@@ -14,3 +14,5 @@ Links to other pages:
 - CRC Cards Part 2: https://github.com/CMPUT301F21T20/HabitTracker/wiki/CRC-Cards-(2-of-3)
 - CRC Cards Part 3: https://github.com/CMPUT301F21T20/HabitTracker/wiki/CRC-Cards-(3-of-3)
 - UML Diagram: https://github.com/CMPUT301F21T20/HabitTracker/wiki/UML-Diagram
+
+
