@@ -4,7 +4,7 @@
 ## I want to add a new habit, giving it a brief title, reason, date to start, repetition days per week, and whether it is a public or private habit.
 ![](https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/add%20habits.png)
 
-# I want to edit an existing habit
+## I want to edit an existing habit
 ![](https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/Edit%20a%20habit.png)
 
 ## I want to delete an existing habit from habits today/habits unbroken (swipe to delete)
