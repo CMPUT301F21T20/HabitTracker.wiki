@@ -22,3 +22,4 @@ Action Items (To be assigned from TA):
 - Yes you need to use firebase.
 - No it's not compusory.
 - You should add a readme and javadocs comments and if possible generated javadoc.
+- testcases for every user requirement and/or every activity
