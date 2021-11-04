@@ -1,5 +1,6 @@
 Questions:
-- Do we need to generate a javaDoc for the the part 3 submission?
+- Do we need to generate a javaDoc for the part 3 submission?
+- At this point in time, what are we missing from the addressed comments, that we did not already address?
 
 Atendees:
 - zhuo7
