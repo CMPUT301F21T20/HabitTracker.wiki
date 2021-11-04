@@ -1,14 +1,14 @@
 User Class:
-![](https://cdn.discordapp.com/attachments/883778645632634935/898681221100503111/Screen_Shot_2021-10-15_at_3.17.45_PM.png)
+![](https://cdn.discordapp.com/attachments/883778645632634935/905748045751283712/unknown.png)
 
-Credentials Class:
-![](https://cdn.discordapp.com/attachments/883778645632634935/898681455444656138/Screen_Shot_2021-10-15_at_3.18.36_PM.png)
-
-Authenticator Class:
-![](https://cdn.discordapp.com/attachments/883778645632634935/898681460356157490/Screen_Shot_2021-10-15_at_3.18.44_PM.png)
+Habit Controller Class:
+![](https://cdn.discordapp.com/attachments/883778645632634935/905748085714612254/unknown.png)
 
 Following Class:
-![](https://cdn.discordapp.com/attachments/883778645632634935/898681462432333844/Screen_Shot_2021-10-15_at_3.18.54_PM.png)
+![](https://cdn.discordapp.com/attachments/883778645632634935/905748436316487680/unknown.png)
 
 Sharing Class:
-![](https://cdn.discordapp.com/attachments/883778645632634935/898681464114266112/Screen_Shot_2021-10-15_at_3.19.03_PM.png)
+![](https://cdn.discordapp.com/attachments/883778645632634935/905748473549303838/unknown.png)
+
+Habit List Controller Class:
+![](https://cdn.discordapp.com/attachments/883778645632634935/905749858634334218/unknown.png)
