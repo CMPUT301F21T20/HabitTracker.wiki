@@ -12,3 +12,6 @@ Sharing Class:
 
 Habit List Controller Class:
 ![](https://cdn.discordapp.com/attachments/883778645632634935/905749858634334218/unknown.png)
+
+Database Controller Class:
+![](https://cdn.discordapp.com/attachments/883778645632634935/906089584536977428/unknown.png)
