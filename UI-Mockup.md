@@ -3,25 +3,33 @@ Image link: https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/re
 ![](https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/register.png)
 
 ## I want to add a new habit, giving it a brief title, reason, date to start, repetition days per week, and whether it is a public or private habit.
+Image link: https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/add%20habits.png
 ![](https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/add%20habits.png)
 
 ## I want to view a given habit and its details or delete an existing habit
+Image link: https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/View%20or%20Delete%20Habit.png
 ![](https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/View%20or%20Delete%20Habit.png)
 
 ## I want to edit an existing habit
+Image link: https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/Edit%20a%20habit.png
 ![](https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/Edit%20a%20habit.png)
 
 ## I want to add a habit event to denote a habit event when it is done, to have an optional photograph (from camera or album) to record, to have an optional location to record.
+Image link: https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/Add%20habit%20event.png
 ![](https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/Add%20habit%20event.png)
 
 ## I want to view the habit events list and edit an existing habit event or delete a habit event.
+Image link: https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/Habit%20Events%20and%20edit.png
 ![](https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/Habit%20Events%20and%20edit.png)
 
 ## I want to open my personal profile or see the users' list
+Image link: https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/open%20personal%20profiles%20and%20show%20users%20list.png
 ![](https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/open%20personal%20profiles%20and%20show%20users%20list.png)
 
 ## I want to search for another doer and ask to follow all their public habits and view the public habits and visual indicators of the other doers I am granted to follow. I want to have visual indicators of the other doers I am granted to follow
+Image link: https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/following.png
 ![](https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/following.png)
 
 ## I want to grant or deny another doer permission to follow all my public habits.
+Image link: https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/follower.png
 ![](https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/follower.png)
