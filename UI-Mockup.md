@@ -26,7 +26,7 @@ Image link: https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/Ha
 Image link: https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/open%20personal%20profiles%20and%20show%20users%20list.png
 ![](https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/open%20personal%20profiles%20and%20show%20users%20list.png)
 
-## I want to search for another doer and ask to follow all their public habits and view the public habits and visual indicators of the other doers I am granted to follow. I want to have visual indicators of the other doers I am granted to follow
+## I want to search for another doer and ask to follow all their public habits and view the public habits and visual indicators of the other doers I am granted to follow.
 Image link: https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/following.png
 ![](https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/following.png)
 
