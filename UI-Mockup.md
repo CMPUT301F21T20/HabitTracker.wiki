@@ -6,6 +6,9 @@ Image link: https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/re
 Image link: https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/add%20habits.png
 ![](https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/add%20habits.png)
 
+## I want to see what habits I need to do today
+![](https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/habits%20today.png)
+
 ## I want to view a given habit and its details or delete an existing habit, and any corresponding habit events
 Image link: https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/View%20or%20Delete%20Habit.png
 ![](https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/View%20or%20Delete%20Habit.png)
