@@ -1,4 +1,4 @@
-## I want to register for a new account, log into my account, and view the list of all my habits
+## I want to register for a new account, log into my account, and view the list of all my habits, I am uniquely identifiable in the system.
 Image link: https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/register.png
 ![](https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/register.png)
 
@@ -17,7 +17,7 @@ Image link: https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/Vi
 Image link: https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/Edit%20a%20habit.png
 ![](https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/Edit%20a%20habit.png)
 
-## I want to add a habit event to denote a habit event when it is done, to have an optional photograph (from camera or album) to record, to have an optional location to record, and update the visual indicator showing how closely I am following its plan over time
+## I want to add a habit event to denote a habit event when it is done, to have an optional photograph (from camera or album) to record, to have an optional location to record, and an optional comment up to 20 characters, and update the visual indicator showing how closely I am following its plan over time.
 Image link: https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/Add%20habit%20event.png
 ![](https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/Add%20habit%20event.png)
 
