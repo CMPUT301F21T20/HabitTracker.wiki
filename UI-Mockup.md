@@ -1,6 +1,5 @@
 ## I want to register for a new account, log into my account, and view my daily habit list and unbroken habit list (be uniquely identifiable in the system)
-[Image link][1]
-[1]: https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/register.png
+Image link: https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/register.png
 ![](https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/register.png)
 
 ## I want to add a new habit, giving it a brief title, reason, date to start, repetition days per week, and whether it is a public or private habit.
