@@ -19,11 +19,8 @@
 ## I want to open my personal profile or see the users' list
 ![](https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/open%20personal%20profiles%20and%20show%20users%20list.png)
 
-## I want to search for another doer and ask to follow all their public habits and view the public habits and visual indicators of the other doers I am granted to follow
+## I want to search for another doer and ask to follow all their public habits and view the public habits and visual indicators of the other doers I am granted to follow. I want to have visual indicators of the other doers I am granted to follow
 ![](https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/following.png)
 
-## I want to have visual indicators of the other doers I am granted to follow
-![]()
-
 ## I want to grant or deny another doer permission to follow all my public habits.
-![]()
+![](https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/follower.png)
