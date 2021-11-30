@@ -1,4 +1,4 @@
-## I want to register for a new account, log into my account, and view my habits list
+## I want to register for a new account, log into my account, and view the list of all my habits
 Image link: https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/register.png
 ![](https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/register.png)
 
@@ -9,7 +9,7 @@ Image link: https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/ad
 ## I want to see what habits I need to do today
 ![](https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/habits%20today.png)
 
-## I want to view a given habit and its details or delete an existing habit, and any corresponding habit events
+## I want to view a given habit and its details and a visual indicator to show how closely I am following its plan over time
 Image link: https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/View%20or%20Delete%20Habit.png
 ![](https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/View%20or%20Delete%20Habit.png)
 
