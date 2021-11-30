@@ -1,4 +1,4 @@
-## I want to register for a new account, log into my account, and view my daily habit list and unbroken habit list (be uniquely identifiable in the system)
+## I want to register for a new account, log into my account, and view my habits list
 Image link: https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/register.png
 ![](https://github.com/CMPUT301F21T20/UIResources/blob/main/ProjectUI/register.png)
 
