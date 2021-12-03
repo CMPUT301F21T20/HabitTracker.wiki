@@ -15,3 +15,13 @@ Habit List Controller Class:
 
 Database Controller Class:
 ![](https://cdn.discordapp.com/attachments/883778645632634935/906089584536977428/unknown.png)
+
+Current User Controller Class:
+![](https://cdn.discordapp.com/attachments/883778645632634935/916205544593821726/unknown.png)
+
+User List Class:
+![](https://cdn.discordapp.com/attachments/883778645632634935/916205544790970399/unknown.png)
+
+User List Controller Class:
+![](https://cdn.discordapp.com/attachments/883778645632634935/916205549899640842/unknown.png)
+
